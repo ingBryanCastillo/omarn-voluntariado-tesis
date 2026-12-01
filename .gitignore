@@ -1,0 +1,24 @@
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Subidas y archivos generados
+backend/static/uploads/
+backend/upload/
+backend/logs/
+*.log
+
+# Archivos temporales de Node.js
+frontend/node_modules/
+frontend/.env
+
+# Archivos de build (React)
+frontend/build/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Variables de entorno (claves)
+.env
+backend/.env
