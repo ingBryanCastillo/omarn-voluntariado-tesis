@@ -1,4 +1,4 @@
-# OMARN Voluntariado — Proyecto de tesis
+<p align="center"><img src="assets/portada.svg" width="100%" alt="OMARN Voluntariado, proyecto de tesis: plataforma web para el voluntariado ambiental municipal. React, Flask, MySQL, JWT y roles, Python."></p>
 
 Plataforma web para gestionar el voluntariado ambiental de la Oficina Municipal de Ambiente y Recursos Naturales (OMARN): jornadas de reforestación y limpieza, inscripción y participación de voluntarios, puntos y ranking, noticias, solicitudes y mensajes de contacto.
 
